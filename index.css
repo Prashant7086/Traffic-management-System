@@ -1,0 +1,313 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smart Traffic Management System - Design System */
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* Dark Tech Theme (default) */
+    --background: 220 20% 7%;
+    --foreground: 210 30% 92%;
+
+    --card: 220 18% 10%;
+    --card-foreground: 210 30% 92%;
+
+    --popover: 220 18% 10%;
+    --popover-foreground: 210 30% 92%;
+
+    --primary: 195 100% 50%;
+    --primary-foreground: 220 20% 7%;
+
+    --secondary: 220 15% 15%;
+    --secondary-foreground: 210 30% 80%;
+
+    --muted: 220 15% 13%;
+    --muted-foreground: 215 15% 50%;
+
+    --accent: 160 100% 45%;
+    --accent-foreground: 220 20% 7%;
+
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 15% 18%;
+    --input: 220 15% 15%;
+    --ring: 195 100% 50%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --warning: 38 100% 55%;
+    --warning-foreground: 220 20% 7%;
+    --success: 142 70% 45%;
+    --success-foreground: 220 20% 7%;
+    --emergency: 0 100% 60%;
+    --emergency-foreground: 220 20% 7%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(195 100% 50%), hsl(220 100% 60%));
+    --gradient-accent: linear-gradient(135deg, hsl(160 100% 45%), hsl(195 100% 50%));
+    --gradient-danger: linear-gradient(135deg, hsl(0 85% 60%), hsl(25 100% 55%));
+    --gradient-card: linear-gradient(145deg, hsl(220 18% 12%), hsl(220 18% 8%));
+    --gradient-hero: linear-gradient(180deg, hsl(220 20% 9%) 0%, hsl(220 20% 5%) 100%);
+
+    /* Glow effects */
+    --glow-primary: 0 0 20px hsl(195 100% 50% / 0.3);
+    --glow-accent: 0 0 20px hsl(160 100% 45% / 0.3);
+    --glow-danger: 0 0 20px hsl(0 85% 60% / 0.4);
+    --glow-warning: 0 0 20px hsl(38 100% 55% / 0.35);
+
+    /* Shadows */
+    --shadow-card: 0 4px 24px hsl(220 20% 3% / 0.6);
+    --shadow-elevated: 0 8px 40px hsl(220 20% 3% / 0.8);
+
+    /* Sidebar */
+    --sidebar-background: 220 22% 6%;
+    --sidebar-foreground: 210 20% 75%;
+    --sidebar-primary: 195 100% 50%;
+    --sidebar-primary-foreground: 220 20% 7%;
+    --sidebar-accent: 220 15% 12%;
+    --sidebar-accent-foreground: 210 30% 88%;
+    --sidebar-border: 220 15% 14%;
+    --sidebar-ring: 195 100% 50%;
+  }
+
+  .light {
+    /* Light Theme */
+    --background: 210 30% 97%;
+    --foreground: 220 20% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 12%;
+
+    --primary: 200 90% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 20% 93%;
+    --secondary-foreground: 220 15% 30%;
+
+    --muted: 210 20% 94%;
+    --muted-foreground: 215 15% 45%;
+
+    --accent: 160 80% 38%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 75% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 15% 85%;
+    --input: 210 15% 92%;
+    --ring: 200 90% 40%;
+
+    /* Custom tokens */
+    --warning: 38 90% 45%;
+    --warning-foreground: 0 0% 100%;
+    --success: 142 60% 38%;
+    --success-foreground: 0 0% 100%;
+    --emergency: 0 85% 50%;
+    --emergency-foreground: 0 0% 100%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(200 90% 40%), hsl(220 80% 50%));
+    --gradient-accent: linear-gradient(135deg, hsl(160 80% 38%), hsl(200 90% 40%));
+    --gradient-danger: linear-gradient(135deg, hsl(0 75% 50%), hsl(25 90% 50%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(210 20% 97%));
+    --gradient-hero: linear-gradient(180deg, hsl(210 25% 96%) 0%, hsl(210 30% 92%) 100%);
+
+    /* Glow effects */
+    --glow-primary: 0 0 15px hsl(200 90% 40% / 0.2);
+    --glow-accent: 0 0 15px hsl(160 80% 38% / 0.2);
+    --glow-danger: 0 0 15px hsl(0 75% 50% / 0.25);
+    --glow-warning: 0 0 15px hsl(38 90% 45% / 0.2);
+
+    /* Shadows */
+    --shadow-card: 0 4px 24px hsl(220 20% 80% / 0.3);
+    --shadow-elevated: 0 8px 40px hsl(220 20% 80% / 0.4);
+
+    /* Sidebar */
+    --sidebar-background: 210 25% 96%;
+    --sidebar-foreground: 220 15% 40%;
+    --sidebar-primary: 200 90% 40%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 20% 92%;
+    --sidebar-accent-foreground: 220 20% 15%;
+    --sidebar-border: 210 15% 88%;
+    --sidebar-ring: 200 90% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Space Grotesk', sans-serif;
+  }
+
+  code, pre, .mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--muted));
+  }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground));
+  }
+}
+
+@layer components {
+  /* Stat Card */
+  .stat-card {
+    @apply rounded-xl p-5 border border-border/50;
+    background: var(--gradient-card);
+    box-shadow: var(--shadow-card);
+    transition: all 0.25s ease;
+  }
+  .stat-card:hover {
+    @apply border-primary/40;
+    box-shadow: var(--glow-primary), var(--shadow-card);
+    transform: translateY(-2px);
+  }
+
+  /* Pulse badge */
+  .pulse-dot {
+    @apply w-2 h-2 rounded-full animate-pulse;
+  }
+
+  /* Glass panel */
+  .glass-panel {
+    background: hsl(var(--card) / 0.7);
+    backdrop-filter: blur(12px);
+    @apply border border-border/40 rounded-xl;
+  }
+
+  /* Node circle for graph */
+  .graph-node {
+    @apply flex items-center justify-center rounded-full border-2 font-bold text-sm cursor-pointer transition-all duration-200;
+  }
+  .graph-node:hover {
+    transform: scale(1.15);
+  }
+
+  /* Emergency badge */
+  .emergency-badge {
+    background: hsl(var(--emergency) / 0.15);
+    @apply border border-destructive/50 text-destructive rounded-full px-3 py-1 text-xs font-semibold;
+    box-shadow: var(--glow-danger);
+  }
+
+  /* Glow text */
+  .glow-text {
+    text-shadow: 0 0 20px hsl(var(--primary) / 0.8);
+  }
+
+  .glow-text-accent {
+    text-shadow: 0 0 20px hsl(var(--accent) / 0.8);
+  }
+
+  /* Nav item */
+  .nav-item {
+    @apply flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium cursor-pointer transition-all duration-200;
+  }
+  .nav-item:hover {
+    @apply bg-secondary text-foreground;
+  }
+  .nav-item.active {
+    background: hsl(var(--primary) / 0.15);
+    @apply text-primary border border-primary/30;
+    box-shadow: var(--glow-primary);
+  }
+
+  /* Table row hover */
+  .tr-hover {
+    @apply transition-colors duration-150;
+  }
+  .tr-hover:hover {
+    background: hsl(var(--primary) / 0.05);
+  }
+
+  /* Signal light */
+  .signal-red { background: hsl(0 85% 60%); box-shadow: 0 0 12px hsl(0 85% 60% / 0.7); }
+  .signal-yellow { background: hsl(38 100% 55%); box-shadow: 0 0 12px hsl(38 100% 55% / 0.7); }
+  .signal-green { background: hsl(142 70% 45%); box-shadow: 0 0 12px hsl(142 70% 45% / 0.7); }
+
+  /* Priority badge colors */
+  .priority-emergency { @apply text-destructive; }
+  .priority-high { @apply text-warning; }
+  .priority-normal { @apply text-muted-foreground; }
+
+  /* Animated gradient border */
+  .gradient-border {
+    position: relative;
+    @apply rounded-xl;
+  }
+  .gradient-border::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    padding: 1px;
+    border-radius: inherit;
+    background: var(--gradient-primary);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+}
+
+@layer utilities {
+  .text-warning { color: hsl(var(--warning)); }
+  .text-success { color: hsl(var(--success)); }
+  .text-emergency { color: hsl(var(--emergency)); }
+  .bg-warning { background-color: hsl(var(--warning)); }
+  .bg-success { background-color: hsl(var(--success)); }
+  .bg-emergency { background-color: hsl(var(--emergency)); }
+
+  .border-warning { border-color: hsl(var(--warning)); }
+  .border-success { border-color: hsl(var(--success)); }
+
+  /* Animations */
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes slideInLeft {
+    from { opacity: 0; transform: translateX(-16px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+  @keyframes scanline {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(100vh); }
+  }
+  @keyframes roadFlow {
+    0% { stroke-dashoffset: 100; }
+    100% { stroke-dashoffset: 0; }
+  }
+
+  .animate-fade-up { animation: fadeInUp 0.4s ease both; }
+  .animate-slide-left { animation: slideInLeft 0.4s ease both; }
+  .animate-blink { animation: blink 1.2s ease-in-out infinite; }
+}
